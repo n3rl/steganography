@@ -1,0 +1,1 @@
+Steganography is the encoding of a secret message into a data file. Specifically, least-bit steganography for images is when you overwrite the last one or two bits of each color channel with data containing a message. This results in almost no noticeable change to the image.
